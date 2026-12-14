@@ -73,7 +73,7 @@ void solve() {
         ll left = i - prefixSmaller[i] - 1;
         ll right = suffixSmaller[i] - i - 1;
         if(left==0 || right==0){
-            res+=(1+left+right);
+            res+=(1LL+left+right);
         }else{
             res+=2;
         }
